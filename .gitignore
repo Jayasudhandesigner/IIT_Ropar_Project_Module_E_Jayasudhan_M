@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data
+# Since we use kagglehub, we don't need to commit local data copies
+.kaggle/
+datasets/
+*.csv
+*.zip
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific
+SUBMISSION_GUIDELINES.md
+report.md
+ppt.md
+video_script.md
+# We keep these for local ref, but only the .ipynb is the main truth for the repo
